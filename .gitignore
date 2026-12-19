@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+*.pyc
+trades.csv
+replay.json
+.env
